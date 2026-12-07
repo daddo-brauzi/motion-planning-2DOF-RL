@@ -1,0 +1,16 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+
+# MATLAB data files: ignored by default...
+*.mat
+# ...except the trained Q-tables, so that compare_tabular.m runs without retraining
+!results/*.mat
+
+# Videos (too heavy for the repository: use GIFs in media/)
+*.mp4
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
